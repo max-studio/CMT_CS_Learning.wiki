@@ -51,4 +51,4 @@
     - 具体时间点，在前两天商议确定（不一定非得周六）。
   
 - v1.0 里程碑
-  - 11.10日结束 v1.0 工作，方便[@Mu-lnz](https://github.com/orgs/max-studio/people/Mu-lnz)在ACM校赛举办后一周的会议上进行宣讲，引导学弟学妹们参与开源和学习 Git 和 Github 协作流程。
+  - 11.10前结束 v1.0 工作，方便[@Mu-lnz](https://github.com/orgs/max-studio/people/Mu-lnz)在ACM校赛举办后一周的会议上进行宣讲，引导学弟学妹们参与开源和学习 Git 和 Github 协作流程。
