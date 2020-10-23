@@ -1,6 +1,6 @@
 会议主题：CMT_CS_Learning v1.0 第二次周会     
 会议时间：20201024  
-与会伙伴：[@sunlingbot](https://github.com/orgs/max-studio/people/sunlingbot), [@QuentinHsu](https://github.com/orgs/max-studio/people/QuentinHsu), [@Mu-lnz](https://github.com/orgs/max-studio/people/Mu-lnz), [@hmm1313133](https://github.com/orgs/max-studio/people/hmm1313133), [chczy](https://github.com/orgs/max-studio/people/chczy1), [Liuary](https://github.com/Liuary), [XiaoYu123456789](https://github.com/XiaoYu123456789)
+与会伙伴：[@sunlingbot](https://github.com/orgs/max-studio/people/sunlingbot), [@QuentinHsu](https://github.com/orgs/max-studio/people/QuentinHsu), [@Mu-lnz](https://github.com/orgs/max-studio/people/Mu-lnz), [@hmm1313133](https://github.com/orgs/max-studio/people/hmm1313133), [chczy](https://github.com/orgs/max-studio/people/chczy1), [Liuary](https://github.com/Liuary), [XiaoYu123456789](https://github.com/XiaoYu123456789), [Y334275](https://github.com/Y334275)
 
 议事日程：
 
