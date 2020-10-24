@@ -1,6 +1,6 @@
 ## Summary
 - 测试主题：CMT_CS_Learning v1.0 灰度测试调研报告 
-- 测试时间：October, 23th ~ October, 24th
+- 测试时间：October, 23th, 24th
 - 存储位置：CMT_CS_Learning 内部文档
 - 目标人群：工作室的算法组和项目组的在校生，含实习期新生
 - 有效反馈数据：25
