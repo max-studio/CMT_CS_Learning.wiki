@@ -1,10 +1,10 @@
 会议主题：MaX.计算机研究室夏季改革计划草案讨论   
 会议时间：20210531  
-与会伙伴：[@jianm-xs](https://github.com/jianm-xs), [@sunlingbot](https://github.com/orgs/max-studio/people/sunlingbot)，[@ShadowDai](https://github.com/ShadowDai), [@Leonardo-ooo](https://github.com/Leonardo-ooo), [@1937026980](https://github.com/1937026980), [@chczy1](https://github.com/chczy1)
+与会伙伴：[@jianm-xs](https://github.com/jianm-xs), [@ShadowDai](https://github.com/ShadowDai), [@Leonardo-ooo](https://github.com/Leonardo-ooo), [@1937026980](https://github.com/1937026980), [@zheng-sm
+](https://github.com/zheng-sm), @程杨, [@chczy1](https://github.com/chczy1), [@Liuary](https://github.com/Liuary), [@sunlingbot](https://github.com/sunlingbot)   
+会议记录：[@angelinapond](https://github.com/angelinapond)   
+抄送人员：[@chinesedarker](https://github.com/chinesedarker), [@hmm1313133](https://github.com/hmm1313133), 项目部负责人  
 
-会议记录：[@]()   
-会议时间：20210531  
-与会伙伴：[@jianm-xs](https://github.com/jianm-xs), [@sunlingbot](https://github.com/orgs/max-studio/people/sunlingbot)，
 
 议事日程：
 
@@ -19,3 +19,6 @@
  - 深入维护与网信和双体的对外关系，初步探讨与网信的合作框架
  - 工作室长期项目的立项，例如建立一个稳定且面向全校（学院）使用的算法平台，即OJ
  - CMT_CS_Learning, CMT_Website, CMT考试系统项目群的联动意义
+
+会议记录：
+
