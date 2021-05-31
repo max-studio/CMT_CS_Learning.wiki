@@ -4,6 +4,7 @@
 ](https://github.com/zheng-sm), @程杨, [@chczy1](https://github.com/chczy1), [@Liuary](https://github.com/Liuary), [@sunlingbot](https://github.com/sunlingbot)   
 会议记录：[@angelinapond](https://github.com/angelinapond)   
 抄送人员：[@chinesedarker](https://github.com/chinesedarker), [@hmm1313133](https://github.com/hmm1313133), 项目部负责人  
+计划书地址：[MaX.计算机研究室2021年夏季改革计划书](https://docs.qq.com/doc/DS1BkalRWcU9SY2pN)  
 
 
 议事日程：
