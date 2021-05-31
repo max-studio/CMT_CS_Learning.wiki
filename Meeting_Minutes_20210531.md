@@ -1,5 +1,9 @@
 会议主题：MaX.计算机研究室夏季改革计划草案讨论   
 会议时间：20210531  
+与会伙伴：[@jianm-xs](https://github.com/jianm-xs), [@sunlingbot](https://github.com/orgs/max-studio/people/sunlingbot)，[@ShadowDai](https://github.com/ShadowDai), [@Leonardo-ooo](https://github.com/Leonardo-ooo), [@1937026980](https://github.com/1937026980), [@chczy1](https://github.com/chczy1)
+
+会议记录：[@]()   
+会议时间：20210531  
 与会伙伴：[@jianm-xs](https://github.com/jianm-xs), [@sunlingbot](https://github.com/orgs/max-studio/people/sunlingbot)，
 
 议事日程：
